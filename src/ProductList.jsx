@@ -116,9 +116,9 @@ const plantsArray = [
         cost: '$9',
       },
       {
-        name: 'Citronella',
-        image: 'https://cdn.pixabay.com/photo/2017/07/27/16/48/toothpick-2546102_1280.jpg',
-        description: 'Its lemony oil is a well-known mosquito repellent.',
+        name: 'Sunflower',
+        image: 'https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=600&q=80',
+        description: 'Acts as a trap crop, drawing aphids away from other plants.',
         cost: '$16',
       },
       {
